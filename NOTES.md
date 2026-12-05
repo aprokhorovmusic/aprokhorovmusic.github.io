@@ -27,11 +27,13 @@ Distributed by Too Lost. Two lines:
 
 - **Electronic and ambient**, written and produced by the artist:
   Kaldt Skrekk, Grey Cathedral, Where Grief Goes Quiet, Nocturnal Static,
-  A Million Gold, Pyatnashka's Yard.
+  For Akira I, A Million Gold, Pyatnashka's Yard.
 - **Classical guitar**, music composed by **Evgeny Baev**, performed by the
   artist: Guitar Sonatas, The Malachite Casket, The Legend of Don Quixote,
   Retro Suite, Seven Dwarfs and One More, Concerto for Two Guitars and
   Orchestra. Baev was his teacher from 1995.
+- **Znamenny Chant** (19 Sep 2026): live recording of Old Believer chant,
+  with Andrey Antokhin.
 
 Collaborators, where they appear: Ilya Podoynitsyn (Music of Open Doors),
 Gleb Chechin (Concerto), Artem Sergeichev (Crystal ship, 2010 — wrote and
@@ -42,8 +44,8 @@ Not everything is original: Music of Open Doors includes Villa-Lobos
 
 ## Details that keep getting guessed wrong
 
-- The catalogue **is published**. 14 releases, most of them live since
-  July–August 2026.
+- The catalogue **is published**. 16 releases, most of them live since
+  July–August 2026. Latest: Znamenny Chant (19 Sep 2026), For Akira I (30 Oct 2026).
 - Releases with Russian lyrics really do have lyrics — the language field is
   correct as it stands and should not be "fixed" to English.
 - Track numbers that once appeared inside track titles on the classical
